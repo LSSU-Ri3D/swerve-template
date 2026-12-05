@@ -15,8 +15,8 @@ Read [STANDARDS.md](STANDARDS.md) before you write anything, it's short.
    git clone https://github.com/LSSU-Ri3D/swerve-template.git
    ```
 3. `./gradlew build`. The first one downloads everything and takes a few minutes.
-4. Set your team number in `.wpilib/wpilib_preferences.json` to whatever the roboRIO was imaged
-   with (it's `0` right now). Deploying over USB works whatever the number is.
+4. The team number is `1157` (`.wpilib/wpilib_preferences.json`), matching how the roboRIO
+   and radio are imaged.
 
 Simulate: `WPILib: Simulate Robot Code` in VS Code. Field-relative drive, autos and odometry all
 work in sim.
