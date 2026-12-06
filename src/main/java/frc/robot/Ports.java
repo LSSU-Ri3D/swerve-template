@@ -4,7 +4,7 @@ package frc.robot;
 // IDs are unique across ALL device types (REV and CTRE would let them overlap, we don't), so
 // "23" always means one physical thing. Tens digit is the group:
 //   1-9    power and robot-wide stuff
-//   1x-4x  swerve corners FL, FR, BL, BR -> x1 drive NEO, x2 steer Kraken, x3 CANcoder
+//   1x-4x  swerve corners FL, FR, BR, BL -> x1 drive NEO, x2 steer Kraken, x3 CANcoder
 //   5x+    one decade per mechanism
 //
 // Put the ID on a label maker sticker on the motor too (really).
@@ -30,13 +30,13 @@ public final class Ports {
   public static final int FR_STEER = 22;
   public static final int FR_ENCODER = 23;
 
-  public static final int BL_DRIVE = 31;
-  public static final int BL_STEER = 32;
-  public static final int BL_ENCODER = 33;
+  public static final int BL_DRIVE = 41;
+  public static final int BL_STEER = 42;
+  public static final int BL_ENCODER = 43;
 
-  public static final int BR_DRIVE = 41;
-  public static final int BR_STEER = 42;
-  public static final int BR_ENCODER = 43;
+  public static final int BR_DRIVE = 31;
+  public static final int BR_STEER = 32;
+  public static final int BR_ENCODER = 33;
 
   // Mechanisms. Rename these once the real ones exist
   public static final int EXAMPLE_ROLLER = 51;
