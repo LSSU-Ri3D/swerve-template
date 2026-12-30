@@ -31,6 +31,7 @@ import edu.wpi.first.math.kinematics.SwerveModuleState;
 import edu.wpi.first.units.measure.Angle;
 import edu.wpi.first.units.measure.AngularVelocity;
 import edu.wpi.first.wpilibj.RobotBase;
+import frc.robot.subsystems.drive.DriveConstants.ModuleSpec;
 import frc.robot.util.Hardware;
 
 // One MK5n corner. Not a subsystem, Drive owns all four and is the only thing that talks to them.

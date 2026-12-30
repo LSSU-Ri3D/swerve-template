@@ -6,8 +6,8 @@ import edu.wpi.first.math.system.plant.DCMotor;
 import edu.wpi.first.math.util.Units;
 import frc.robot.Ports;
 
-// Our drivebase: 4x SDS MK5n on the R1 (low) ratio, NEO v1.1 drive on SPARK MAX, Kraken X44 steer,
-// CANcoders, 4" wheels, 30x30 frame. Anything tagged BRING-UP gets set on the real robot by going
+// Our drivebase: 4x SDS MK5n on the R3 (High) ratio, NEO v1.1 drive on SPARK MAX, Kraken X44 steer,
+// CANcoders, 4" wheels, 29x29 frame. Anything tagged BRING-UP gets set on the real robot by going
 // through the checklist in the README, don't guess them.
 public final class DriveConstants {
   private DriveConstants() {}
@@ -18,7 +18,7 @@ public final class DriveConstants {
   }
 
   // Which gyro is on the robot right now. This is the only line to change to swap them
-  public static final GyroType GYRO = GyroType.NAVX3;
+  public static final GyroType GYRO = GyroType.PIGEON_1;
 
   public record ModuleSpec(
       String name,
@@ -116,7 +116,7 @@ public final class DriveConstants {
           Ports.FL_DRIVE,
           Ports.FL_STEER,
           Ports.FL_ENCODER,
-          0.0,
+          0.4660,
           new Translation2d(WHEEL_BASE_METERS / 2, TRACK_WIDTH_METERS / 2));
 
   public static final ModuleSpec FRONT_RIGHT =
@@ -125,7 +125,7 @@ public final class DriveConstants {
           Ports.FR_DRIVE,
           Ports.FR_STEER,
           Ports.FR_ENCODER,
-          0.0,
+          -0.207,
           new Translation2d(WHEEL_BASE_METERS / 2, -TRACK_WIDTH_METERS / 2));
 
   public static final ModuleSpec BACK_LEFT =
@@ -134,7 +134,7 @@ public final class DriveConstants {
           Ports.BL_DRIVE,
           Ports.BL_STEER,
           Ports.BL_ENCODER,
-          0.0,
+          -0.460,
           new Translation2d(-WHEEL_BASE_METERS / 2, TRACK_WIDTH_METERS / 2));
 
   public static final ModuleSpec BACK_RIGHT =
@@ -143,7 +143,7 @@ public final class DriveConstants {
           Ports.BR_DRIVE,
           Ports.BR_STEER,
           Ports.BR_ENCODER,
-          0.0,
+          0.0220,
           new Translation2d(-WHEEL_BASE_METERS / 2, -TRACK_WIDTH_METERS / 2));
 
   // always FL, FR, BL, BR. Every array of module stuff in this package is in this order
