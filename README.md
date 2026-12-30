@@ -1,7 +1,7 @@
 # LSSU Ri3D swerve template
 
-Our robot code base for BIOCORE: swerve on 4 SDS MK5n (R1), NEO v1.1 drive on SPARK MAX, Kraken X44
-steer, CANcoders, NavX3 on CAN (or a Pigeon 1.0), 30x30 frame. Everything is ready before kickoff, so
+Our robot code base for BIOCORE: swerve on 4 SDS MK5n (R3), NEO v1.1 drive on SPARK MAX, Kraken X44
+steer, CANcoders, Pigeon 1.0 (or a NavX3 on CAN), 29x29 frame. Everything is ready before kickoff, so
 build day is just adding mechanisms.
 
 Read [STANDARDS.md](STANDARDS.md) before you write anything, it's short.
@@ -43,9 +43,9 @@ StudicaLib (NavX3) refuses to sit next to it.
 
 ## Hardware notes
 
-- **MK5n R1:** 7.03:1 drive (12:54, 32:25, 15:30), 287:11 steer, 4" wheel, ~14.1 ft/s free with a
-  NEO. For R2/R3 change the pinion in `DRIVE_GEAR_RATIO` **and** `COUPLE_RATIO`.
-- **Geometry:** wheel centers are 24.757" apart both ways, measured off the Robot 27 chassis in
+- **MK5n R3:** 5.27:1 drive (16:54, 32:25, 15:30), 287:11 steer, 4" wheel, ~18.8 ft/s free with a
+  NEO. For R1/R2 change the pinion in `DRIVE_GEAR_RATIO` **and** `COUPLE_RATIO`.
+- **Geometry:** wheel centers are 23.757" apart both ways, measured off the Robot 27 chassis in
   Onshape.
 - **Steering** closes the loop on the Talon with the CANcoder as a remote sensor (no Phoenix Pro
   needed).

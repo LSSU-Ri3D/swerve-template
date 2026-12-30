@@ -30,10 +30,10 @@ public final class DriveConstants {
 
   // ---- Geometry, from the Robot 27 chassis in Onshape ----
 
-  // Wheel centers are 12.379" off center both ways (1.5*sqrt(2)" in from the rail centerline), so
+  // Wheel centers are 11.879" off center both ways (1.5*sqrt(2)" in from the rail centerline), so
   // it's a square. If the frame changes, re-measure from CAD
-  public static final double TRACK_WIDTH_METERS = Units.inchesToMeters(24.757);
-  public static final double WHEEL_BASE_METERS = Units.inchesToMeters(24.757);
+  public static final double TRACK_WIDTH_METERS = Units.inchesToMeters(23.757);
+  public static final double WHEEL_BASE_METERS = Units.inchesToMeters(23.757);
 
   public static final double WHEEL_RADIUS_METERS = Units.inchesToMeters(2.0);
 
@@ -42,9 +42,9 @@ public final class DriveConstants {
 
   // ---- Gearing, off SDS's MK5n spec sheet ----
 
-  // R1 is 12:54, 32:25, 15:30 = 7.03:1. For R2 swap the pinion to 14T, R3 is 16T, and change it
+  // R3 is 16:54, 32:25, 15:30 = 5.27:1. For R2 swap the pinion to 14T, R1 is 12T, and change it
   // in COUPLE_RATIO too
-  public static final double DRIVE_GEAR_RATIO = (54.0 / 12.0) * (25.0 / 32.0) * (30.0 / 15.0);
+  public static final double DRIVE_GEAR_RATIO = (54.0 / 16.0) * (25.0 / 32.0) * (30.0 / 15.0);
 
   public static final double STEER_GEAR_RATIO = 287.0 / 11.0;
 
@@ -52,7 +52,7 @@ public final class DriveConstants {
   // a bit even with the drive motor stopped (54 / pinion teeth motor turns per module turn). If we
   // ignore it odometry drifts ~0.2 m every time a module spins all the way around.
   // BRING-UP: the sign gets checked with the coupling test in the README
-  public static final double COUPLE_RATIO = 54.0 / 12.0;
+  public static final double COUPLE_RATIO = 54.0 / 16.0;
 
   public static final double DRIVE_METERS_PER_MOTOR_ROTATION =
       2 * Math.PI * WHEEL_RADIUS_METERS / DRIVE_GEAR_RATIO;
@@ -61,7 +61,7 @@ public final class DriveConstants {
 
   public static final DCMotor DRIVE_MOTOR = DCMotor.getNEO(1);
 
-  // Theoretical free speed, ~4.29 m/s (14.1 ft/s). On carpet we'll really get ~85% of that
+  // Theoretical free speed, ~5.73 m/s (18.8 ft/s). On carpet we'll really get ~85% of that
   public static final double MAX_SPEED_MPS =
       DRIVE_MOTOR.freeSpeedRadPerSec / DRIVE_GEAR_RATIO * WHEEL_RADIUS_METERS;
 
